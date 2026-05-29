@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Moonstone Gazette — Minecraft Build Chronicle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button id="darkToggle" aria-label="Toggle dark mode">🌙 Toggle Dark Mode</button>
+
+  <div class="newspaper">
+    <div class="paper-ribbon">The Moonstone Gazette • Build Edition • Vol. 1</div>
+
+    <div class="search-toolbar" aria-label="Search newspaper content">
+      <label for="searchBar" class="search-label">Search builds</label>
+      <input type="text" id="searchBar" placeholder="Search by build name, mood, or detail" autocomplete="off">
+    </div>
+    <p id="noResults" class="no-results" hidden>No matching builds found in this issue.</p>
+
+    <section class="page active" id="page1">
+      <header class="front-head">
+        <div class="front-title-block">
+          <p class="paper-tag">Daily Chronicle of Crafted Realms</p>
+          <h1 class="headline animate">Moonstone Gazette</h1>
+          <p class="subtitle">Fantasy dispatch from the world of block-built wonders</p>
+        </div>
+        <div class="front-meta">
+          <p class="date">Issue #1 — May 28, 2026</p>
+          <p class="editorial">By the Starforge Editorial Desk</p>
+        </div>
+      </header>
+
+      <div class="hero-grid single-column">
+        <article class="feature-story full-spread">
+          <div class="section-label">Front Page Feature</div>
+          <h2>Emberforge Citadel Rises Beyond the Mist</h2>
+          <div class="media-grid">
+            <figure class="photo-card builder-photo">
+              <img src="images/upcloseshot (1).png" alt="Portrait-style close-up of the builder working on the fantasy build" class="article-img">
+              <figcaption>Builder spotlight • The artisan behind the citadel</figcaption>
+            </figure>
+            <div class="photo-note note-top">
+              <p class="note-label">Builder note</p>
+              <p>The artisan layered brass trim, weathered stone, lantern glow, and fading moss into the fortress so every stair and mural feels like it was built by a wandering smith.</p>
+              <p>Silvery ash, cracked copper, and velvet shadows made the structure feel like a relic pulled from a moonlit ruin, with every corner carrying a little movement.</p>
+            </div>
+            <div class="photo-note note-bottom">
+              <p class="note-label">Main build note</p>
+              <p>The ridge view frames the fortress as a beacon above the fog, with bridges, terraces, and drifting clouds turning the scene into a cinematic postcard of old magic.</p>
+              <p>Even the empty fields around the build feel intentional, with muted gray stones and pale pink light softening the shape of the castle against the dark sky.</p>
+            </div>
+            <figure class="photo-card hero-photo main-build-photo">
+              <img src="images/faraway.png (2).png" alt="A dramatic fantasy-style Minecraft build in the fog" class="article-img hero-img">
+              <figcaption>Main build • Emberforge Citadel from the ridge</figcaption>
+            </figure>
+          </div>
+          <p>
+            In a realm where stone becomes legend, the Emberforge Citadel emerged from the river fog as a monument of brass, lantern light, and patient craftsmanship. Builders claim the fortress channels ancient energy through its stair towers, while the surrounding paths guide every traveler toward its glowing central hall.
+          </p>
+          <p>
+            Witnesses report mirrored roofs, copper trim, and layered terraces that make the build appear as if it were carved from moonlight. The structure has quickly become the week’s most discussed creation among builders, theorists, and adventurers alike.
+          </p>
+          <div class="stat-row">
+            <span class="stat-chip">4 towers</span>
+            <span class="stat-chip">28 lanterns</span>
+            <span class="stat-chip">Legendary lighting</span>
+          </div>
+          <div class="long-copy-block">
+            <p>
+              The citadel stands as a monument to patient texture work, careful lighting, and a dramatic sense of atmosphere. Every terrace, lantern line, and stained stone edge seems chosen to deepen the feeling of ancient royalty without sacrificing the fantasy edge that makes the build memorable.
+            </p>
+            <p>
+              When seen at sunrise, the fortress reads like a forgotten shrine. At midnight, the copper glow and lantern trails create a hush of movement that seems to animate the whole structure. It is precisely this blend of strong architecture and theatrical mood that has made the Emberforge Citadel the headline build of the issue.
+            </p>
+          </div>
+
+          <div class="spread-decorative-line" aria-hidden="true"></div>
+
+          <aside class="side-column">
+            <div class="news-card">
+              <div class="section-label">Inside Brief</div>
+              <h3>Skybridge Archive</h3>
+              <p>
+                A suspended bridge of birch, glass, and crystal beams now anchors the eastern ridge, completing a dramatic route between cloud towers and hillside gardens.
+              </p>
+            </div>
+
+            <div class="news-card">
+              <div class="section-label">Community Notes</div>
+              <h3>Builders’ Roundtable</h3>
+              <ul class="bullet-list">
+                <li>Lantern alleys inspired by enchanted markets.</li>
+                <li>Stonework patterns copied from old temple ruins.</li>
+                <li>Night-time screenshots are said to glow like starlight.</li>
+              </ul>
+            </div>
+
+            <div class="news-card quote-card">
+              <div class="section-label">Editorial Quote</div>
+              <blockquote>
+                “Every block has a story, and this build makes the skyline feel alive.”
+              </blockquote>
+              <p class="quote-author">— The Lantern Correspondent</p>
+            </div>
+
+            <div class="news-card">
+              <div class="section-label">Field Report</div>
+              <h3>Palette Study</h3>
+              <p>
+                Muted ash, copper glow, and pale moonlight sharpen each edge without washing out the dramatic silhouette, giving the fortress a haunted elegance.
+              </p>
+            </div>
+          </aside>
+        </article>
+      </div>
+    </section>
+
+    <section class="page" id="page2">
+      <header class="front-head article-page-head">
+        <div class="front-title-block">
+          <p class="paper-tag">Feature Spread</p>
+          <h2 class="headline article-title">Moonlit Church & The Bell Court</h2>
+          <p class="subtitle">A sacred skyline stitched from stained glass, bell towers, and twilight fog.</p>
+        </div>
+        <div class="front-meta">
+          <p class="date">Page 2 • Sacred Architecture • May 28, 2026</p>
+          <p class="editorial">By the Starforge Editorial Desk</p>
+        </div>
+      </header>
+
+      <article class="feature-story full-church-story">
+        <div class="section-label">Build Spotlight</div>
+
+        <div class="church-hero-grid">
+          <figure class="photo-card hero-photo">
+            <img src="images/church.png.jpg" alt="A towering fantasy church build with stained glass and bell towers" class="article-img hero-img">
+            <figcaption>Moonlit Church • The bell court at dusk</figcaption>
+          </figure>
+
+          <div class="photo-note note-top">
+            <p class="note-label">Architect note</p>
+            <p>
+              The church’s silhouette leans into sanctuary mood with tall spires, carved arches, and ivy-draped stone, giving the build the weight of an ancient cathedral.
+            </p>
+            <p>
+              Warm lantern light spills through the windows, turning the chapel into a glowing landmark rather than just a decorative structure.
+            </p>
+          </div>
+
+          <div class="photo-note note-bottom">
+            <p class="note-label">Page note</p>
+            <p>
+              Even the surrounding path feels ceremonial, with mossy steps, twilight fog, and creeping vines guiding the eye toward the heart of the build.
+            </p>
+            <p>
+              Every element works together to create the mood of a place where ritual, memory, and architecture meet in one quiet scene.
+            </p>
+          </div>
+        </div>
+
+        <p>
+          Set along a narrow stone path of ivy and moss, the Moonlit Church leans into the emotional power of stained glass, bell towers, and ancient masonry. Its tall spires suggest a place of gathering, while the warm interior glow makes the whole structure feel alive in the evening haze.
+        </p>
+        <p>
+          The design uses weathered brick, pale stone, and dark slate to create a solemn reverence without losing visual elegance. Rounded arches, candlelight windows, and careful symmetry give the church the feeling of a relic from a forgotten realm, where every prayer seems to echo through the halls.
+        </p>
+
+        <div class="stat-row">
+          <span class="stat-chip">Bell court</span>
+          <span class="stat-chip">Stained glass</span>
+          <span class="stat-chip">Twilight glow</span>
+        </div>
+
+        <div class="long-copy-block">
+          <p>
+            In this build, the church is not simply a setting but a mood board in block form. The carefully chosen stone palette softens harsh edges, while the raised windows and distant towers turn the whole chapel into a focal point for the eye.
+          </p>
+          <p>
+            It feels like the sort of place that would carry the memory of centuries inside its walls, where each lantern and altar stone seems to add another layer of quiet legend.
+          </p>
+        </div>
+
+        <div class="mini-list">
+          <div class="mini-card">
+            <span class="mini-label">Lighting</span>
+            <p>Soft warm lantern light spills through stained windows, giving the church a ceremonial glow.</p>
+          </div>
+          <div class="mini-card">
+            <span class="mini-label">Architecture</span>
+            <p>Stone arches, bell towers, and narrow walkways create a dramatic path toward the chapel.</p>
+          </div>
+          <div class="mini-card">
+            <span class="mini-label">Mood</span>
+            <p>Muted gray shadows and pale pink light balance solemnity with fantasy atmosphere.</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="page" id="page3">
+      <header class="inside-head">
+        <div>
+          <p class="paper-tag">Closing Section</p>
+          <h2 class="page-title">What the Realm Is Watching</h2>
+        </div>
+        <p class="date">Page 3 • Reader's Dispatch</p>
+      </header>
+
+      <div class="closing-grid">
+        <article class="story-block wide">
+          <div class="section-label">Reader's Bulletin</div>
+          <h3>Top Builds to Follow</h3>
+          <div class="rank-list">
+            <div class="rank-item">
+              <span class="rank-number">01</span>
+              <div>
+                <h4>Emberforge Citadel</h4>
+                <p>Perfect for dramatic skyline shots and layered fantasy detail.</p>
+              </div>
+            </div>
+            <div class="rank-item">
+              <span class="rank-number">02</span>
+              <div>
+                <h4>Moonbeard Keep</h4>
+                <p>Brings medieval mood through stone texture and carefully staged lighting.</p>
+              </div>
+            </div>
+            <div class="rank-item">
+              <span class="rank-number">03</span>
+              <div>
+                <h4>Skybridge Archive</h4>
+                <p>A floating route that turns navigation into a cinematic moment.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <aside class="story-block aside-block">
+          <div class="section-label">Final Notes</div>
+          <h3>Crafting Tip of the Week</h3>
+          <p>
+            Use contrasts between warm torchlight, cool stone, and rich foliage to make every build feel more cinematic. A single glowing pathway can make a whole world feel enchanted.
+          </p>
+          <div class="stat-row">
+            <span class="stat-chip">Fantasy mood</span>
+            <span class="stat-chip">Cinematic framing</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <div class="nav" aria-label="Newspaper pages">
+      <button id="prevBtn" type="button">← Previous Page</button>
+      <button id="nextBtn" type="button">Next Page →</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
